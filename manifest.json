@@ -1,18 +1,18 @@
 {
 	"schema": 1,
 	"launcher": {
-		"version": "0.3.0",
+		"version": "0.3.1",
 		"setup": {
-			"url": "https://github.com/BotAndis/Cognix-Releases/releases/download/launcher-v0.3.0/Cognix.Launcher.Setup.0.3.0.exe",
-			"sha256": "dd6ce37b7a06710f9f68be0cbc9ff07edccf7fd5f2414363ac36790a81cd2df9",
-			"size": 128551155
+			"url": "https://github.com/BotAndis/Cognix-Releases/releases/download/launcher-v0.3.1/Cognix.Launcher.Setup.0.3.1.exe",
+			"sha256": "df4279a498e813df0e82efe58ec98fea942f76af37f3f0cb1eb6dd7c1af243bd",
+			"size": 128552386
 		},
 		"mac": {
 			"bundle": "Cognix Launcher.app",
 			"zip": {
-				"url": "https://github.com/BotAndis/Cognix-Releases/releases/download/launcher-v0.3.0/cognix-launcher-0.3.0-mac.zip",
-				"sha256": "4b47ccd297bdb15d51a79c0cbe34ad78eee72b6d98b680977262bc646988d67b",
-				"size": 149004658
+				"url": "https://github.com/BotAndis/Cognix-Releases/releases/download/launcher-v0.3.1/cognix-launcher-0.3.1-mac.zip",
+				"sha256": "4102d010813100c6d81d8c03ce7fddc4d6b27c290e0c9cce09723231eb2a7fdc",
+				"size": 149005501
 			}
 		}
 	},
