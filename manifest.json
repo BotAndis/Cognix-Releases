@@ -41,19 +41,19 @@
 			"name": "Cognix OS",
 			"dir": "Cognix OS",
 			"exe": "Cognix OS.exe",
-			"version": "0.2.23",
+			"version": "0.2.24",
 			"page": "https://github.com/BotAndis/Cognix-Releases/releases",
 			"zip": {
-				"url": "https://github.com/BotAndis/Cognix-Releases/releases/download/cognix-os-v0.2.23/cognix-os-0.2.23-win.zip",
-				"sha256": "7e8f425e9fbf72dd84a342eb606fd63e36a70bfcbbbde08974bf0cf262d7096a",
-				"size": 45617932
+				"url": "https://github.com/BotAndis/Cognix-Releases/releases/download/cognix-os-v0.2.24/cognix-os-0.2.24-win.zip",
+				"sha256": "e404bfc5da7a5507441ee2339208f032b86da4b1faa1c8ab1eb20ec5708c079a",
+				"size": 45618075
 			},
 			"mac": {
 				"bundle": "Cognix OS.app",
 				"zip": {
-					"url": "https://github.com/BotAndis/Cognix-Releases/releases/download/cognix-os-v0.2.23/cognix-os-0.2.23-mac.zip",
-					"sha256": "49e25f4dd44c04bf077e3aa83c84b85c8d32014b2871dab50523c9b8e2c65144",
-					"size": 175890353
+					"url": "https://github.com/BotAndis/Cognix-Releases/releases/download/cognix-os-v0.2.24/cognix-os-0.2.24-mac.zip",
+					"sha256": "6b887dfc591b51844953bfcde0cc6bc8f0d83301c550ee4e1a910b263cdbff73",
+					"size": 175890475
 				}
 			}
 		},
